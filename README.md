@@ -1,3 +1,7 @@
+> **Ovia Inc fork** — We maintain this fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), DeepSeek's harness where everything is a plugin. **Story:** the harness is the product, more often than the model is — the same model behaves like a different worker inside a different harness. A plugin-first harness from a frontier lab is a reference design our agent evaluations have to reckon with, beside the other harnesses on this shelf. Upstream credit: DeepSeek. License: MIT (see LICENSE). The upstream project is documented below.
+
+---
+
 # DeepSeek Harness
 
 English | [中文](README.zh.md)
