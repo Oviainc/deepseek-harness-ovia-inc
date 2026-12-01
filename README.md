@@ -1,6 +1,26 @@
-> **Ovia Inc fork** — We maintain this fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), DeepSeek's harness where everything is a plugin. **Story:** the harness is the product, more often than the model is — the same model behaves like a different worker inside a different harness. A plugin-first harness from a frontier lab is a reference design our agent evaluations have to reckon with, beside the other harnesses on this shelf. Upstream credit: DeepSeek. License: MIT (see LICENSE). The upstream project is documented below.
+> **Ovia Inc fork reference:** This repository is a fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), kept by Ovia Inc Studio Lab. Upstream credit: DeepSeek Harness is a DeepSeek AI project, released under the MIT License, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
 
----
+# DeepSeek Harness, on the OVIA shelf
+
+![Ovia Inc — DeepSeek Harness brand artwork, from the upstream desktop installer assets](apps/desktop/installer/assets/brand.png)
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+DeepSeek Harness sits on the OVIA harness shelf: an open-source agent harness from DeepSeek AI where everything is a plugin, built on the Cordis component framework, shipping a command line, a web UI and a desktop application around the same core. The seat is the architecture. A harness decides what an agent can perceive, which tools it can reach, and how its work is supervised, so a plugin-first harness from a frontier lab is a reference design the OVIA agent evaluations have to reckon with, beside the other harnesses on this shelf. It is in developer preview and moving fast, with breaking changes promised; the fork is therefore held as a dated snapshot of the design at the fork point, not a base to build on.
+
+## Story
+
+The fork enters the collection from a conviction the shelf keeps testing: the harness is the product, more often than the model is. The same model behaves like a different worker inside a different harness, and DeepSeek publishing its own harness, plugin by plugin on a composability framework with a research paper behind it, gives the collection the frontier-lab version of that argument in runnable form. We evaluate its plugin boundaries, its safety notice and session model, and how its desktop and web surfaces present agent work to the person supervising it. Upstream has moved thousands of commits past the fork point since; any adoption starts from a reviewed refresh, and the snapshot stands as the record of the design as first published.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. DeepSeek Harness figure sur l'étagère des harnais d'OVIA : un harnais d'agent open source de DeepSeek AI où tout est un plugin, bâti sur le cadre Cordis, avec interface en ligne de commande, interface web et application de bureau autour du même noyau.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. DeepSeek Harness está en el estante de arneses de OVIA: un arnés de agente de código abierto de DeepSeek AI donde todo es un complemento, construido sobre el marco Cordis, con línea de comandos, interfaz web y aplicación de escritorio alrededor del mismo núcleo.
 
 # DeepSeek Harness
 
