@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 DeepSeek Harness sits on the OVIA harness shelf: an open-source agent harness from DeepSeek AI where everything is a plugin, built on the Cordis component framework, shipping a command line, a web UI and a desktop application around the same core. The seat is the architecture. A harness decides what an agent can perceive, which tools it can reach, and how its work is supervised, so a plugin-first harness from a frontier lab is a reference design the OVIA agent evaluations have to reckon with, beside the other harnesses on this shelf. It is in developer preview and moving fast, with breaking changes promised; the fork is therefore held as a dated snapshot of the design at the fork point, not a base to build on.
 
